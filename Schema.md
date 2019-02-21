@@ -1,5 +1,5 @@
-# Database Schema
-## `users`
+# [Database Schema](https://github.com/SamArdrey/ThisIsNotInstagram/wiki/Schema#Database)
+## [`users`](https://github.com/SamArdrey/ThisIsNotInstagram/wiki/Schema#users)
 
 |    Column Name      |  Data Type    |  Details                    |
 |---------------------|---------------|-----------------------------|
