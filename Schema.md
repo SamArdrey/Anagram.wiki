@@ -1,16 +1,56 @@
-# [Database Schema](https://github.com/SamArdrey/ThisIsNotInstagram/wiki/Schema#Database)
-## [`users`]
-|    Column Name      |  Data Type    |  Details                    |
-|---------------------|---------------|-----------------------------|
-|  `id`               |  integer      |  not null, primary key      |
-|  `username`         |  string       |  not null                   | 
-|  `email`            |  string       |  not null, indexed, unique  |
-|  `password_digest`  |  string       |  not null                   |
-|  `session_token`    |  string       |  not null, indexed, unique  |
-|  `created_at`       |  datetime     |  not null                   |
-|  `updated_at`       |  datetime     |  not null                   |
+# Database Schema
+## `users`
 
+|  Column Name          |  Data Type    |  Details                           |
+|-----------------------|---------------|------------------------------------|
+|  `id`                 |  integer      |  not null, primary key             |
+|  `username`           |  string       |  not null                          | 
+|  `email`              |  string       |  not null, indexed, unique         |
+|  `profile_image_url`  |  url          |  allow null                        |*see note
+|  `password_digest`    |  string       |  not null                          |
+|  `session_token`      |  string       |  not null, indexed, unique         |
+|  `created_at`         |  datetime     |  not null                          |
+|  `updated_at`         |  datetime     |  not null                          |
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-#
+## `images` - see note
+|  Column Name          |  Data Type    |  Details                           |
+|-----------------------|---------------|------------------------------------|
+|  `id`                 |  integer      |  not null, indexed                 |
+|  `image_url`          |  url          |  not null                          |
+|  `body`               |  string       |  allow null                        |
+|  `author_id`          |  integer      |  not null, foreign key             |
+|  `created_at`         |  datetime     |  not null                          |
+|  `updated_at`         |  datetime     |  not null                          |
+*index on `author_id`
+*author_id references users
+
+## `likes`
+|  Column Name          |  Data Type    |  Details                           |
+|-----------------------|---------------|------------------------------------|
+|  `id`                 |  integer      |  not null, primary key             |
+|  `user_id`            |  integer      |  not null. foreign key, indexed    |
+|  `post_id`            |  integer      |  not null, foreign key, indexed    |
+|  `created_at`         |  datetime     |  not null                          |
+|  `updated_at`         |  datetime     |  not null                          |
+*index on `user_id, unique: true`
+*index on `[user_id, post_id], unique: true`
+*user_id references users
+*post_id references images
+
+## `image_comments`
+|  Column Name          |  Data Type    |  Details                           |
+|-----------------------|---------------|------------------------------------|
+|  `id`                 |  integer      |  not null, primary key             |
+|  `body`               |  string       |  not null                          |
+|  `parent_id`          |  integer      |  Allow null, foreign key, indexed  |
+|  `post_id`            |  integer      |  not null, foreign key, indexed    |
+|  `created_at`         |  datetime     |  not null                          |
+|  `updated_at`         |  datetime     |  not null                          |
+*index on `parent_id`
+*index on `post_id`
+
+
+
+NOTE: anything image related may be replaced with active storage. Updating with image tables and references for sake of being thorough.
