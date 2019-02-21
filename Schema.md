@@ -1,6 +1,5 @@
 # Database Schema
 ## `users`
-
 |  Column Name          |  Data Type    |  Details                           |
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, primary key             |
@@ -24,7 +23,7 @@
 |  `created_at`         |  datetime     |  not null                          |
 |  `updated_at`         |  datetime     |  not null                          |
 * index on `author_id`
-* author_id references users
+* author_id references `users`
 
 ## `image_likes`
 |  Column Name          |  Data Type    |  Details                           |
@@ -36,8 +35,8 @@
 |  `updated_at`         |  datetime     |  not null                          |
 * index on `user_id, unique: true`
 * index on `[user_id, image_id], unique: true`
-* user_id references users
-* image_id references images
+* user_id references `users`
+* image_id references `images`
 
 ## `comments`
 |  Column Name          |  Data Type    |  Details                           |
@@ -50,8 +49,8 @@
 |  `updated_at`         |  datetime     |  not null                          |
 * index on `parent_id`
 * index on `image_id`
-* parent_id references 'comments'
-* image_id references 'images`
+* parent_id references `comments`
+* image_id references `images`
 
 ## `follows`
 |  Column Name          |  Data Type    |  Details                           |
@@ -62,9 +61,9 @@
 |  `created_at`         |  datetime     |  not null                          |
 |  `updated_at`         |  datetime     |  not null                          |
 * index on `followed_id`
-* index on 'follower_id`
-* followed_id references users
-* follower_id references users
+* index on `follower_id`
+* followed_id references `users`
+* follower_id references `users`
 
 ### NOTE: would a photo feed table for each user be necessary?
 
