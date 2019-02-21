@@ -1,10 +1,10 @@
 # State Shape
-`{
-  entities: {
-    users: {
-      1: {
-        id: 1,
-        username: 'bananio',
+`{`
+  `entities: {`
+  `  users: {`
+      `1: {`
+   `     id: 1,`
+      `  username: 'bananio',`
         email: 'banana@lover.com',
         profile_image_url: '1.jpg'
       },
