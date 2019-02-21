@@ -1,6 +1,6 @@
 # State Shape
 `
-{
+ {
 
   entities: {
     users: {
