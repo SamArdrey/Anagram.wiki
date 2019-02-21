@@ -11,6 +11,7 @@
 |  `session_token`      |  string       |  not null, indexed, unique         |
 |  `created_at`         |  datetime     |  not null                          |
 |  `updated_at`         |  datetime     |  not null                          |
+
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
@@ -23,6 +24,7 @@
 |  `author_id`          |  integer      |  not null, foreign key             |
 |  `created_at`         |  datetime     |  not null                          |
 |  `updated_at`         |  datetime     |  not null                          |
+
 *index on `author_id`
 *author_id references users
 
@@ -34,6 +36,7 @@
 |  `post_id`            |  integer      |  not null, foreign key, indexed    |
 |  `created_at`         |  datetime     |  not null                          |
 |  `updated_at`         |  datetime     |  not null                          |
+
 *index on `user_id, unique: true`
 *index on `[user_id, post_id], unique: true`
 *user_id references users
@@ -48,6 +51,7 @@
 |  `post_id`            |  integer      |  not null, foreign key, indexed    |
 |  `created_at`         |  datetime     |  not null                          |
 |  `updated_at`         |  datetime     |  not null                          |
+
 *index on `parent_id`
 *index on `post_id`
 *parent_id references 'comments'
@@ -56,10 +60,11 @@
 |  Column Name          |  Data Type    |  Details                           |
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, primary key             |
-|  `followed_id`            |  integer      |  Allow null, foreign key, indexed  |
+|  `followed_id`        |  integer      |  Allow null, foreign key, indexed  |
 |  `follower_id`        |  integer      |  not null, foreign key, indexed    |
 |  `created_at`         |  datetime     |  not null                          |
 |  `updated_at`         |  datetime     |  not null                          |
+
 *index on `followed_id`
 *index on 'follower_id`
 *followed_id references users
