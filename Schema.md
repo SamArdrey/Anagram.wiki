@@ -1,6 +1,5 @@
 # [Database Schema](https://github.com/SamArdrey/ThisIsNotInstagram/wiki/Schema#Database)
-## [`users`](https://github.com/SamArdrey/ThisIsNotInstagram/wiki/Schema#users)
-
+## [`users`]
 |    Column Name      |  Data Type    |  Details                    |
 |---------------------|---------------|-----------------------------|
 |  `id`               |  integer      |  not null, primary key      |
