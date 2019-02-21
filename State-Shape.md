@@ -1,6 +1,5 @@
 # State Shape
-`
- {
+` {
 
   entities: {
     users: {
@@ -119,8 +118,6 @@
   session: {
     session: { currentUserId: 25 }
   }
-}
-
-`
+} `
 
 ### note: errors.follows && errors.image_like need updates
