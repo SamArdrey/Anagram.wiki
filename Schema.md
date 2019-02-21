@@ -43,14 +43,17 @@
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, primary key             |
 |  `body`               |  string       |  not null                          |
+|  `user_id`            |  integer      |  Allow null, foreign key, indexed  |
 |  `parent_id`          |  integer      |  Allow null, foreign key, indexed  |
-|  `image_id`            |  integer      |  not null, foreign key, indexed    |
+|  `image_id`           |  integer      |  not null, foreign key, indexed    |
 |  `created_at`         |  datetime     |  not null                          |
 |  `updated_at`         |  datetime     |  not null                          |
 * index on `parent_id`
 * index on `image_id`
+* index on `user_id`
 * `parent_id` references `comments`
 * `image_id` references `images`
+* `user_id` references `user_id`
 
 ## `follows`
 |  Column Name          |  Data Type    |  Details                           |
