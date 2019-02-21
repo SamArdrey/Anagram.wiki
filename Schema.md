@@ -26,7 +26,7 @@
 *index on `author_id`
 *author_id references users
 
-## `likes`
+## `image_likes`
 |  Column Name          |  Data Type    |  Details                           |
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, primary key             |
@@ -39,7 +39,7 @@
 *user_id references users
 *post_id references images
 
-## `image_comments`
+## `comments`
 |  Column Name          |  Data Type    |  Details                           |
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, primary key             |
@@ -50,7 +50,21 @@
 |  `updated_at`         |  datetime     |  not null                          |
 *index on `parent_id`
 *index on `post_id`
+*parent_id references 'comments'
 
+## `follows`
+|  Column Name          |  Data Type    |  Details                           |
+|-----------------------|---------------|------------------------------------|
+|  `id`                 |  integer      |  not null, primary key             |
+|  `followed_id`            |  integer      |  Allow null, foreign key, indexed  |
+|  `follower_id`        |  integer      |  not null, foreign key, indexed    |
+|  `created_at`         |  datetime     |  not null                          |
+|  `updated_at`         |  datetime     |  not null                          |
+*index on `followed_id`
+*index on 'follower_id`
+*followed_id references users
+*follower_id references users
 
+###NOTE: would a photo feed table for each user be necessary?
 
-NOTE: anything image related may be replaced with active storage. Updating with image tables and references for sake of being thorough.
+###NOTE: anything image related may be replaced with active storage. Updating with image tables and references for sake of being thorough.
