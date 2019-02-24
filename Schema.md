@@ -3,10 +3,10 @@
 |  Column Name          |  Data Type    |  Details                           |
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, primary key             |
-|  `profile_body`       |  string       |  not null                          |
 |  `name`               |  string       |  not null                          |
 |  `username`           |  string       |  not null                          | 
 |  `email`              |  string       |  not null, indexed, unique         |
+|  `profile_body`       |  string       |  not null                          |
 |  `password_digest`    |  string       |  not null                          |
 |  `session_token`      |  string       |  not null, indexed, unique         |
 |  `created_at`         |  datetime     |  not null                          |
