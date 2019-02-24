@@ -4,7 +4,7 @@
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, primary key             |
 |  `profile_body`       |  string       |  not null                          |
-|  `Name`               |  string       |  not null                          |
+|  `name`               |  string       |  not null                          |
 |  `username`           |  string       |  not null                          | 
 |  `email`              |  string       |  not null, indexed, unique         |
 |  `password_digest`    |  string       |  not null                          |
