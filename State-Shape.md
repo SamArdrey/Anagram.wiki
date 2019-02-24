@@ -1,27 +1,31 @@
 # State Shape
-`
-{
 
+` 
+
+{
   entities: { 
 
     users: {
       1: {
         id: 1,
         username: 'bananio',
+        name: 'Yahtzee Player',
+        profile_body: 'best photo taker EVER',
         email: 'banana@lover.com',
-        profile_image_url: '1.jpg'
       },
       6001: {
         id: 6001,
-        username: 'scottish',
+        username: 'danish',
         email: 'blue@cheese.com',
-        profile_image_url: '272.jpg'
+        name: 'Baller B',
+        profile_body: 'best photo taker EVER',
       },
       10000001: {
         id: 10000001,
         username: 'YARR',
+        name: 'Shot Caller'
+        profile_body: 'best photo taker EVER'
         email: 'ima@pirate.com',
-        profile_image_url: '111.jpg'
       },
     },
     images: {
@@ -120,6 +124,8 @@
   session: {
     session: { currentUserId: 25 }
   }
-}`
+ }
+
+`
 
 ### note: errors.follows && errors.image_like need updates
