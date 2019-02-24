@@ -14,7 +14,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-## `postss` - see note
+## `posts` - see note
 |  Column Name          |  Data Type    |  Details                           |
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, indexed                 |
@@ -26,7 +26,7 @@
 * index on `author_id`
 * `author_id` references `users`
 
-## `image_likes`
+## `post_likes`
 |  Column Name          |  Data Type    |  Details                           |
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, primary key             |
