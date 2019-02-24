@@ -3,6 +3,8 @@
 |  Column Name          |  Data Type    |  Details                           |
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, primary key             |
+|  `profile_body`       |  string       |  not null                          |
+|  `Name`               |  string       |  not null                          |
 |  `username`           |  string       |  not null                          | 
 |  `email`              |  string       |  not null, indexed, unique         |
 |  `profile_image_url`  |  url          |  allow null                        |*see note
