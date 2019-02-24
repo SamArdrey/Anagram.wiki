@@ -36,8 +36,8 @@
 
 ### `likes`
 
-* `POST /api/chirps/:post_id/likes` - like a post
+* `POST /api/posts/:post_id/likes` - like a post
 
-* DELETE /api/chirps/:post_id/likes` - unlike a post
+* DELETE /api/posts/:post_id/likes` - unlike a post
 
 ### `
