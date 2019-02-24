@@ -69,6 +69,4 @@
 * `followed_id` references `users`
 * `follower_id` references `users`
 
-### NOTE: would a photo feed table for each user be necessary?
-
 ### NOTE: anything image related may be replaced with active storage. Updating with image tables and references for sake of being thorough.
