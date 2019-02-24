@@ -10,6 +10,14 @@
 
 * `GET /api/users` - returns the user information of displayed posts and for the User Search feature
 
+* `GET /api/users/new` - sign up page
+
 * `POST /api/users` - sign up
 
-* `GET /api/users/new` - sign up page
+### `SESSION`
+
+* `GET /api/session/new` - log in page
+
+* `POST /api/session` - log in
+
+* `DELETE /api/session` - log out
