@@ -21,6 +21,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `ProfileComponent`
   * `PostIndex`
     * `PostIndexItem`
+* `/users/:userId/post`
+  * `PostShow`
 * `/posts/new`
   * `PostForm`
 * `/posts/:postsId`
