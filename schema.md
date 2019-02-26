@@ -65,5 +65,3 @@
 * index on `[followed_id, follower_id] unique: true`;
 * `followed_id` references `users`
 * `follower_id` references `users`
-
-### NOTE: anything image related may be replaced with active storage. Updating with image tables and references for sake of being thorough.
