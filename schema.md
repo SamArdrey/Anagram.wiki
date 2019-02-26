@@ -31,11 +31,12 @@
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, primary key             |
 |  `user_id`            |  integer      |  not null. foreign key, indexed    |
-|  `image_id`            |  integer      |  not null, foreign key, indexed    |
+|  `image_id`            |  integer      |  not null, foreign key, indexed   |
 |  `created_at`         |  datetime     |  not null                          |
 |  `updated_at`         |  datetime     |  not null                          |
 * index on `user_id, unique: true`
 * index on `[user_id, image_id], unique: true`
+* index on `image_id`
 * `user_id` references `users`
 * `image_id` references `images`
 
@@ -46,14 +47,11 @@
 |  `body`               |  string       |  not null                          |
 |  `user_id`            |  integer      |  Allow null, foreign key, indexed  |
 |  `parent_id`          |  integer      |  Allow null, foreign key, indexed  |
-|  `image_id`           |  integer      |  not null, foreign key, indexed    |
 |  `created_at`         |  datetime     |  not null                          |
 |  `updated_at`         |  datetime     |  not null                          |
 * index on `parent_id`
-* index on `image_id`
 * index on `user_id`
 * `parent_id` references `comments`
-* `image_id` references `images`
 * `user_id` references `user_id`
 
 ## `follows`
@@ -64,8 +62,7 @@
 |  `follower_id`        |  integer      |  not null, foreign key, indexed    |
 |  `created_at`         |  datetime     |  not null                          |
 |  `updated_at`         |  datetime     |  not null                          |
-* index on `followed_id`
-* index on `follower_id`
+* index on `[followed_id, follower_id] unique: true`;
 * `followed_id` references `users`
 * `follower_id` references `users`
 
