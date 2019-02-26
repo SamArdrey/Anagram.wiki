@@ -26,7 +26,7 @@
         email: 'ima@pirate.com',
       },
     },
-    images: {
+    posts: {
       1: {
         id: 1,
         image_url: 'thisurl.jpg'
@@ -46,7 +46,7 @@
         author_id: 10000001
       }
     },
-    image_likes: {
+    post_likes: {
       1: {
         id: 1,
         user_id: 1,
@@ -69,21 +69,18 @@
         body: 'This is DOPE!',
         user_id: 6001,
         parent_id: null,
-        image_id: 1
       },
       2: {
         id: 2,
         body: 'Second!',
         user_id: 10000001,
         parent_id: 1,
-        image_id: 1
       },
       3: {
         id: 3,
         body: 'Third!',
         user_id: 1,
         parent_id: 2,
-        image_id: 1
       }
     },
     follows: {
