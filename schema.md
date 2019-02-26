@@ -14,7 +14,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-## `posts` - see note
+## `posts`
 |  Column Name          |  Data Type    |  Details                           |
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, indexed                 |
