@@ -19,7 +19,6 @@
 |  Column Name          |  Data Type    |  Details                           |
 |-----------------------|---------------|------------------------------------|
 |  `id`                 |  integer      |  not null, indexed                 |
-|  `image_url`          |  url          |  not null                          |
 |  `body`               |  string       |  allow null                        |
 |  `author_id`          |  integer      |  not null, foreign key             |
 |  `created_at`         |  datetime     |  not null                          |
