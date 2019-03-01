@@ -18,7 +18,7 @@
 ## `posts`
 |  Column Name          |  Data Type    |  Details                           |
 |-----------------------|---------------|------------------------------------|
-|  `id`                 |  integer      |  not null, indexed                 |
+|  `id`                 |  integer      |  not null, indexed, primary key    |
 |  `body`               |  string       |  allow null                        |
 |  `author_id`          |  integer      |  not null, foreign key             |
 |  `created_at`         |  datetime     |  not null                          |
