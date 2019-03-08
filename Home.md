@@ -1,6 +1,6 @@
 Welcome to the Anagram wiki!
 
-* [link!](https://myanagram.herokuapp.com/#/)
+* [Live Demo](https://myanagram.herokuapp.com/#/)
 
 * [Schema](https://github.com/SamArdrey/ThisIsNotInstagram/wiki/Schema)
 
